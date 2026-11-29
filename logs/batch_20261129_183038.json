@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-11-29T18:30:38.468514",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261129_183038_000",
+      "language": "c",
+      "problem": "trie data structure",
+      "code_length": 241,
+      "file": "20261129_183038_000_c_trie_data_structure.c",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261129_183038_001",
+      "language": "python",
+      "problem": "quicksort implementation",
+      "code_length": 299,
+      "file": "20261129_183038_001_python_quicksort_implementation.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261129_183038_002",
+      "language": "rust",
+      "problem": "dynamic programming fibonacci",
+      "code_length": 225,
+      "file": "20261129_183038_002_rust_dynamic_programming_fibonacci.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261129_183038_003",
+      "language": "javascript",
+      "problem": "CLI argument parser",
+      "code_length": 239,
+      "file": "20261129_183038_003_javascript_CLI_argument_parser.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

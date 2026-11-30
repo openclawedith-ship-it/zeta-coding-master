@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-11-30T22:49:57.444636",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261130_224957_000",
+      "language": "x86_assembly",
+      "problem": "topological sort",
+      "code_length": 311,
+      "file": "20261130_224957_000_x86_assembly_topological_sort.asm",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261130_224957_001",
+      "language": "go",
+      "problem": "Redis clone",
+      "code_length": 193,
+      "file": "20261130_224957_001_go_Redis_clone.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261130_224957_002",
+      "language": "c",
+      "problem": "QR code generator",
+      "code_length": 239,
+      "file": "20261130_224957_002_c_QR_code_generator.c",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261130_224957_003",
+      "language": "rust",
+      "problem": "Cron expression parser",
+      "code_length": 218,
+      "file": "20261130_224957_003_rust_Cron_expression_parser.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

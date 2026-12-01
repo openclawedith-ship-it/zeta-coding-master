@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-01T11:28:37.750708",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261201_112837_000",
+      "language": "go",
+      "problem": "graph adjacency list",
+      "code_length": 202,
+      "file": "20261201_112837_000_go_graph_adjacency_list.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261201_112837_001",
+      "language": "rust",
+      "problem": "gzip compression",
+      "code_length": 212,
+      "file": "20261201_112837_001_rust_gzip_compression.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261201_112837_002",
+      "language": "javascript",
+      "problem": "HTTP server from scratch",
+      "code_length": 244,
+      "file": "20261201_112837_002_javascript_HTTP_server_from_scratch.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261201_112837_003",
+      "language": "go",
+      "problem": "bellman-ford algorithm",
+      "code_length": 204,
+      "file": "20261201_112837_003_go_bellman-ford_algorithm.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

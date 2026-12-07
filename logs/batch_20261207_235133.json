@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-07T23:51:33.836667",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261207_235133_000",
+      "language": "javascript",
+      "problem": "dijkstra shortest path",
+      "code_length": 242,
+      "file": "20261207_235133_000_javascript_dijkstra_shortest_path.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261207_235133_001",
+      "language": "go",
+      "problem": "JSON parser",
+      "code_length": 193,
+      "file": "20261207_235133_001_go_JSON_parser.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261207_235133_002",
+      "language": "javascript",
+      "problem": "CSV parser",
+      "code_length": 230,
+      "file": "20261207_235133_002_javascript_CSV_parser.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261207_235133_003",
+      "language": "go",
+      "problem": "regex engine basics",
+      "code_length": 201,
+      "file": "20261207_235133_003_go_regex_engine_basics.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

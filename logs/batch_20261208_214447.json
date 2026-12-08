@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-08T21:44:47.909131",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261208_214447_000",
+      "language": "rust",
+      "problem": "Cron expression parser",
+      "code_length": 218,
+      "file": "20261208_214447_000_rust_Cron_expression_parser.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261208_214447_001",
+      "language": "python",
+      "problem": "topological sort",
+      "code_length": 291,
+      "file": "20261208_214447_001_python_topological_sort.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261208_214447_002",
+      "language": "x86_assembly",
+      "problem": "base64 encoder/decoder",
+      "code_length": 323,
+      "file": "20261208_214447_002_x86_assembly_base64_encoder_decoder.asm",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261208_214447_003",
+      "language": "x86_assembly",
+      "problem": "gzip compression",
+      "code_length": 311,
+      "file": "20261208_214447_003_x86_assembly_gzip_compression.asm",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-09T21:05:16.039291",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261209_210516_000",
+      "language": "go",
+      "problem": "JSON parser",
+      "code_length": 193,
+      "file": "20261209_210516_000_go_JSON_parser.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261209_210516_001",
+      "language": "x86_assembly",
+      "problem": "quicksort implementation",
+      "code_length": 327,
+      "file": "20261209_210516_001_x86_assembly_quicksort_implementation.asm",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261209_210516_002",
+      "language": "x86_assembly",
+      "problem": "graph adjacency list",
+      "code_length": 319,
+      "file": "20261209_210516_002_x86_assembly_graph_adjacency_list.asm",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261209_210516_003",
+      "language": "rust",
+      "problem": "Code formatter",
+      "code_length": 210,
+      "file": "20261209_210516_003_rust_Code_formatter.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

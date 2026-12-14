@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-14T06:03:35.393720",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261214_060335_000",
+      "language": "rust",
+      "problem": "coin change problem",
+      "code_length": 215,
+      "file": "20261214_060335_000_rust_coin_change_problem.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261214_060335_001",
+      "language": "python",
+      "problem": "trie data structure",
+      "code_length": 294,
+      "file": "20261214_060335_001_python_trie_data_structure.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261214_060335_002",
+      "language": "javascript",
+      "problem": "longest common subsequence",
+      "code_length": 246,
+      "file": "20261214_060335_002_javascript_longest_common_subsequence.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261214_060335_003",
+      "language": "x86_assembly",
+      "problem": "chat server (websocket)",
+      "code_length": 325,
+      "file": "20261214_060335_003_x86_assembly_chat_server_websocket.asm",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

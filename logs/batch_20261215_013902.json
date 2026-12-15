@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-15T01:39:02.762361",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261215_013902_000",
+      "language": "go",
+      "problem": "trie data structure",
+      "code_length": 201,
+      "file": "20261215_013902_000_go_trie_data_structure.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261215_013902_001",
+      "language": "javascript",
+      "problem": "base64 encoder/decoder",
+      "code_length": 242,
+      "file": "20261215_013902_001_javascript_base64_encoder_decoder.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261215_013902_002",
+      "language": "c",
+      "problem": "2FA TOTP generator",
+      "code_length": 240,
+      "file": "20261215_013902_002_c_2FA_TOTP_generator.c",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261215_013902_003",
+      "language": "python",
+      "problem": "URL shortener backend",
+      "code_length": 296,
+      "file": "20261215_013902_003_python_URL_shortener_backend.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-17T19:20:33.041701",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261217_192033_000",
+      "language": "go",
+      "problem": "Image resizer",
+      "code_length": 195,
+      "file": "20261217_192033_000_go_Image_resizer.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261217_192033_001",
+      "language": "go",
+      "problem": "JSON parser",
+      "code_length": 193,
+      "file": "20261217_192033_001_go_JSON_parser.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261217_192033_002",
+      "language": "x86_assembly",
+      "problem": "merge sort algorithm",
+      "code_length": 319,
+      "file": "20261217_192033_002_x86_assembly_merge_sort_algorithm.asm",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261217_192033_003",
+      "language": "python",
+      "problem": "2FA TOTP generator",
+      "code_length": 293,
+      "file": "20261217_192033_003_python_2FA_TOTP_generator.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

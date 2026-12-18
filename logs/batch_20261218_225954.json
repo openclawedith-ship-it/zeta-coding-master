@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-18T22:59:54.822505",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261218_225954_000",
+      "language": "c",
+      "problem": "Image resizer",
+      "code_length": 235,
+      "file": "20261218_225954_000_c_Image_resizer.c",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261218_225954_001",
+      "language": "python",
+      "problem": "CRUD REST API",
+      "code_length": 288,
+      "file": "20261218_225954_001_python_CRUD_REST_API.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261218_225954_002",
+      "language": "python",
+      "problem": "JWT authentication",
+      "code_length": 293,
+      "file": "20261218_225954_002_python_JWT_authentication.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261218_225954_003",
+      "language": "javascript",
+      "problem": "edit distance algorithm",
+      "code_length": 243,
+      "file": "20261218_225954_003_javascript_edit_distance_algorithm.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

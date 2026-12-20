@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-20T19:02:10.964082",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261220_190210_000",
+      "language": "python",
+      "problem": "edit distance algorithm",
+      "code_length": 298,
+      "file": "20261220_190210_000_python_edit_distance_algorithm.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261220_190210_001",
+      "language": "rust",
+      "problem": "binary tree traversal (BFS/DFS)",
+      "code_length": 227,
+      "file": "20261220_190210_001_rust_binary_tree_traversal_BFS_DFS.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261220_190210_002",
+      "language": "python",
+      "problem": "Redis clone",
+      "code_length": 286,
+      "file": "20261220_190210_002_python_Redis_clone.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261220_190210_003",
+      "language": "python",
+      "problem": "longest common subsequence",
+      "code_length": 301,
+      "file": "20261220_190210_003_python_longest_common_subsequence.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

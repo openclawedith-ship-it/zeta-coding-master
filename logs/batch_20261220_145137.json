@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-20T14:51:37.516889",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261220_145137_000",
+      "language": "javascript",
+      "problem": "markdown to HTML converter",
+      "code_length": 246,
+      "file": "20261220_145137_000_javascript_markdown_to_HTML_converter.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261220_145137_001",
+      "language": "go",
+      "problem": "matrix chain multiplication",
+      "code_length": 209,
+      "file": "20261220_145137_001_go_matrix_chain_multiplication.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261220_145137_002",
+      "language": "rust",
+      "problem": "Image resizer",
+      "code_length": 209,
+      "file": "20261220_145137_002_rust_Image_resizer.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261220_145137_003",
+      "language": "c",
+      "problem": "CRUD REST API",
+      "code_length": 235,
+      "file": "20261220_145137_003_c_CRUD_REST_API.c",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

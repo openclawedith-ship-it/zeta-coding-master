@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-25T02:20:48.917526",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261225_022048_000",
+      "language": "python",
+      "problem": "regex engine basics",
+      "code_length": 294,
+      "file": "20261225_022048_000_python_regex_engine_basics.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261225_022048_001",
+      "language": "rust",
+      "problem": "coin change problem",
+      "code_length": 215,
+      "file": "20261225_022048_001_rust_coin_change_problem.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261225_022048_002",
+      "language": "python",
+      "problem": "longest common subsequence",
+      "code_length": 301,
+      "file": "20261225_022048_002_python_longest_common_subsequence.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261225_022048_003",
+      "language": "go",
+      "problem": "stack with min() in O(1)",
+      "code_length": 206,
+      "file": "20261225_022048_003_go_stack_with_min_in_O1.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

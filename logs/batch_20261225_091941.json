@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-25T09:19:41.421442",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261225_091941_000",
+      "language": "c",
+      "problem": "CSV parser",
+      "code_length": 232,
+      "file": "20261225_091941_000_c_CSV_parser.c",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261225_091941_001",
+      "language": "python",
+      "problem": "Config file reader",
+      "code_length": 293,
+      "file": "20261225_091941_001_python_Config_file_reader.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261225_091941_002",
+      "language": "go",
+      "problem": "gzip compression",
+      "code_length": 198,
+      "file": "20261225_091941_002_go_gzip_compression.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261225_091941_003",
+      "language": "rust",
+      "problem": "JWT authentication",
+      "code_length": 214,
+      "file": "20261225_091941_003_rust_JWT_authentication.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

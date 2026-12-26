@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-26T22:55:50.490051",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261226_225550_000",
+      "language": "c",
+      "problem": "coin change problem",
+      "code_length": 241,
+      "file": "20261226_225550_000_c_coin_change_problem.c",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261226_225550_001",
+      "language": "go",
+      "problem": "hashmap with collision handling",
+      "code_length": 213,
+      "file": "20261226_225550_001_go_hashmap_with_collision_handlin.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261226_225550_002",
+      "language": "python",
+      "problem": "WebSocket chat",
+      "code_length": 289,
+      "file": "20261226_225550_002_python_WebSocket_chat.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261226_225550_003",
+      "language": "javascript",
+      "problem": "binary tree traversal (BFS/DFS)",
+      "code_length": 251,
+      "file": "20261226_225550_003_javascript_binary_tree_traversal_BFS_DFS.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

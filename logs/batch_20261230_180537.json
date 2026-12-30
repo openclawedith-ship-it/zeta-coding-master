@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-30T18:05:37.016172",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261230_180537_000",
+      "language": "javascript",
+      "problem": "matrix chain multiplication",
+      "code_length": 247,
+      "file": "20261230_180537_000_javascript_matrix_chain_multiplication.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261230_180537_001",
+      "language": "python",
+      "problem": "TCP port scanner",
+      "code_length": 291,
+      "file": "20261230_180537_001_python_TCP_port_scanner.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261230_180537_002",
+      "language": "c",
+      "problem": "topological sort",
+      "code_length": 238,
+      "file": "20261230_180537_002_c_topological_sort.c",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261230_180537_003",
+      "language": "python",
+      "problem": "Template engine",
+      "code_length": 290,
+      "file": "20261230_180537_003_python_Template_engine.py",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

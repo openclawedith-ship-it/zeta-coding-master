@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-31T19:33:24.640328",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261231_193324_000",
+      "language": "go",
+      "problem": "merge sort algorithm",
+      "code_length": 202,
+      "file": "20261231_193324_000_go_merge_sort_algorithm.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261231_193324_001",
+      "language": "javascript",
+      "problem": "stack with min() in O(1)",
+      "code_length": 244,
+      "file": "20261231_193324_001_javascript_stack_with_min_in_O1.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261231_193324_002",
+      "language": "rust",
+      "problem": "trie data structure",
+      "code_length": 215,
+      "file": "20261231_193324_002_rust_trie_data_structure.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261231_193324_003",
+      "language": "go",
+      "problem": "trie data structure",
+      "code_length": 201,
+      "file": "20261231_193324_003_go_trie_data_structure.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}

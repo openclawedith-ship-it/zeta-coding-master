@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-31T11:55:53.150073",
+  "batch_size": 4,
+  "runs": [
+    {
+      "id": "20261231_115553_000",
+      "language": "rust",
+      "problem": "QR code generator",
+      "code_length": 213,
+      "file": "20261231_115553_000_rust_QR_code_generator.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261231_115553_001",
+      "language": "go",
+      "problem": "TCP port scanner",
+      "code_length": 198,
+      "file": "20261231_115553_001_go_TCP_port_scanner.go",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261231_115553_002",
+      "language": "javascript",
+      "problem": "WebSocket chat",
+      "code_length": 234,
+      "file": "20261231_115553_002_javascript_WebSocket_chat.js",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    },
+    {
+      "id": "20261231_115553_003",
+      "language": "rust",
+      "problem": "hashmap with collision handling",
+      "code_length": 227,
+      "file": "20261231_115553_003_rust_hashmap_with_collision_handlin.rs",
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1)"
+      },
+      "status": "success"
+    }
+  ]
+}
